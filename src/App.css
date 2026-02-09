@@ -1,0 +1,91 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+}
+body{
+
+
+    /* display: flex; */
+    /* justify-content: center; */
+    align-items: center;
+}
+
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+*::selection{
+  background-color: rgb(222, 222, 103);
+}
+
+h1{
+    
+  color:rgb(105, 47, 8) ;
+  font-weight: 700;
+  text-decoration: underline 4px dotted rgb(147, 147, 111);
+}
+.btn{
+
+  width: auto;
+  height: auto;
+  padding: 15px;
+  margin: 10px;
+  font-size: 20px;
+  color: rgb(255, 255, 130);
+  font-weight: 700;
+  border-radius: 10px;
+  border: 2px transparent solid;
+  background-color: rgba(206, 142, 99, 0.548);
+  transition: all 0.5s ease;
+}
+
+.btn:hover{
+
+  border: 2px rgb(206, 142, 99) solid;
+  background-color: rgb(244, 244, 147);
+  color: rgb(90, 62, 44);
+}
+.display{
+
+  color: rgb(244, 244, 147);
+  font-weight: 900;
+  font-size: 100px;
+}
+.bluebox 
+{
+  background-color: rgb(68, 51, 40);
+  border-radius: 50px;
+  padding: 10px;
+  width: 100%;
+  height: 400px;
+  align-content: center;
+  justify-items: center;
+}
+
+
+.container{
+  padding: 20px;
+  background-color: rgba(203, 195, 185, 0.557);
+  min-height: 600px;
+  align-content: center;
+  border-radius: 30px;
+
+  
+}
+
+.row{
+  display: flex;
+  padding: 10px;
+  justify-content: space-evenly;
+}
+
+
+
+.col-6 {
+  width: 50%;
+  padding: 10px;
+  box-sizing: border-box;
+}
